@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة ساعات وأيام العمل</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>حاسبة العمل الإحترافية</h2>
+
+        <div class="section card">
+            <h3>البيانات الأساسية (الأيام)</h3>
+            <div class="input-group">
+                <label>عدد أيام العمل:</label>
+                <input type="number" id="workDays" placeholder="مثلاً: 20" oninput="calculate()">
+            </div>
+            <div class="input-group">
+                <label>ثمن العمل اليومي (DH):</label>
+                <input type="number" id="dayPrice" placeholder="مثلاً: 100" oninput="calculate()">
+            </div>
+            <div class="result-line" id="daysResult">مجموع الأيام: 0.00</div>
+        </div>
+
+        <div id="extraHoursContainer">
+            </div>
+
+        <button class="btn-add" onclick="addNewExtraHourRow()">+ إضافة نوع ساعات إضافية</button>
+
+        <hr>
+
+        <div class="final-results card">
+            <h3>الخلاصة النهائية</h3>
+            <div id="summary">
+                <p>إجمالي الساعات الإضافية: <span id="totalExtraHoursOnly">0</span> ساعة</p>
+                <p>مجموع مبالغ الساعات الإضافية: <span id="totalExtraMoney">0.00</span></p>
+                <p class="grand-total">المجموع الكلي (أيام + ساعات): <span id="grandTotal">0.00</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
